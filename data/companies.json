@@ -1,0 +1,402 @@
+[
+  {
+    "id": "1",
+    "name": "Vercel",
+    "website": "https://vercel.com",
+    "sector": "Developer Tools",
+    "stage": "Series C",
+    "location": "San Francisco, CA",
+    "founded": 2015,
+    "employees": "200-500",
+    "description": "Platform for frontend developers, providing speed and reliability.",
+    "tags": [
+      "infrastructure",
+      "developer tools",
+      "cloud",
+      "deployment"
+    ],
+    "funding": "$313M",
+    "lastRound": "Series C",
+    "logo": "V"
+  },
+  {
+    "id": "2",
+    "name": "Linear",
+    "website": "https://linear.app",
+    "sector": "Productivity",
+    "stage": "Series B",
+    "location": "San Francisco, CA",
+    "founded": 2019,
+    "employees": "50-100",
+    "description": "Issue tracking tool built for high-performance teams.",
+    "tags": [
+      "productivity",
+      "project management",
+      "saas",
+      "b2b"
+    ],
+    "funding": "$52M",
+    "lastRound": "Series B",
+    "logo": "L"
+  },
+  {
+    "id": "3",
+    "name": "Retool",
+    "website": "https://retool.com",
+    "sector": "Developer Tools",
+    "stage": "Series C",
+    "location": "San Francisco, CA",
+    "founded": 2017,
+    "employees": "200-500",
+    "description": "Build internal tools remarkably fast.",
+    "tags": [
+      "low-code",
+      "internal tools",
+      "developer tools",
+      "saas"
+    ],
+    "funding": "$145M",
+    "lastRound": "Series C",
+    "logo": "R"
+  },
+  {
+    "id": "4",
+    "name": "Loom",
+    "website": "https://loom.com",
+    "sector": "Communication",
+    "stage": "Acquired",
+    "location": "San Francisco, CA",
+    "founded": 2015,
+    "employees": "200-500",
+    "description": "Video messaging for the workplace.",
+    "tags": [
+      "communication",
+      "video",
+      "async",
+      "collaboration"
+    ],
+    "funding": "$203M",
+    "lastRound": "Acquired by Atlassian",
+    "logo": "L"
+  },
+  {
+    "id": "5",
+    "name": "Notion",
+    "website": "https://notion.so",
+    "sector": "Productivity",
+    "stage": "Series C",
+    "location": "San Francisco, CA",
+    "founded": 2016,
+    "employees": "500-1000",
+    "description": "All-in-one workspace for notes, docs, and projects.",
+    "tags": [
+      "productivity",
+      "notes",
+      "wiki",
+      "collaboration"
+    ],
+    "funding": "$343M",
+    "lastRound": "Series C",
+    "logo": "N"
+  },
+  {
+    "id": "6",
+    "name": "Figma",
+    "website": "https://figma.com",
+    "sector": "Design",
+    "stage": "Acquired",
+    "location": "San Francisco, CA",
+    "founded": 2012,
+    "employees": "1000+",
+    "description": "Collaborative interface design tool.",
+    "tags": [
+      "design",
+      "collaboration",
+      "prototype",
+      "ui"
+    ],
+    "funding": "$333M",
+    "lastRound": "Acquired",
+    "logo": "F"
+  },
+  {
+    "id": "7",
+    "name": "Supabase",
+    "website": "https://supabase.com",
+    "sector": "Developer Tools",
+    "stage": "Series B",
+    "location": "San Francisco, CA",
+    "founded": 2020,
+    "employees": "50-100",
+    "description": "Open source Firebase alternative with Postgres.",
+    "tags": [
+      "database",
+      "backend",
+      "open source",
+      "developer tools"
+    ],
+    "funding": "$116M",
+    "lastRound": "Series B",
+    "logo": "S"
+  },
+  {
+    "id": "8",
+    "name": "Descript",
+    "website": "https://descript.com",
+    "sector": "Media",
+    "stage": "Series C",
+    "location": "San Francisco, CA",
+    "founded": 2017,
+    "employees": "100-200",
+    "description": "Audio and video editing platform that works like a doc.",
+    "tags": [
+      "media",
+      "video editing",
+      "ai",
+      "podcast"
+    ],
+    "funding": "$100M",
+    "lastRound": "Series C",
+    "logo": "D"
+  },
+  {
+    "id": "9",
+    "name": "Stripe",
+    "website": "https://stripe.com",
+    "sector": "Fintech",
+    "stage": "Late Stage",
+    "location": "San Francisco, CA",
+    "founded": 2010,
+    "employees": "8000+",
+    "description": "Payment infrastructure for the internet.",
+    "tags": [
+      "payments",
+      "fintech",
+      "api",
+      "infrastructure"
+    ],
+    "funding": "$9.4B",
+    "lastRound": "Series I",
+    "logo": "S"
+  },
+  {
+    "id": "10",
+    "name": "Planetscale",
+    "website": "https://planetscale.com",
+    "sector": "Developer Tools",
+    "stage": "Series C",
+    "location": "San Francisco, CA",
+    "founded": 2018,
+    "employees": "100-200",
+    "description": "MySQL-compatible serverless database platform.",
+    "tags": [
+      "database",
+      "mysql",
+      "serverless",
+      "developer tools"
+    ],
+    "funding": "$105M",
+    "lastRound": "Series C",
+    "logo": "P"
+  },
+  {
+    "id": "11",
+    "name": "Clerk",
+    "website": "https://clerk.com",
+    "sector": "Developer Tools",
+    "stage": "Series B",
+    "location": "New York, NY",
+    "founded": 2020,
+    "employees": "50-100",
+    "description": "Authentication and user management for modern applications.",
+    "tags": [
+      "auth",
+      "identity",
+      "developer tools",
+      "saas"
+    ],
+    "funding": "$55M",
+    "lastRound": "Series B",
+    "logo": "C"
+  },
+  {
+    "id": "12",
+    "name": "Runway",
+    "website": "https://runwayml.com",
+    "sector": "AI/ML",
+    "stage": "Series C",
+    "location": "New York, NY",
+    "founded": 2018,
+    "employees": "100-200",
+    "description": "AI-powered creative tools for video generation.",
+    "tags": [
+      "ai",
+      "video",
+      "generative",
+      "creative tools"
+    ],
+    "funding": "$237M",
+    "lastRound": "Series C",
+    "logo": "R"
+  },
+  {
+    "id": "13",
+    "name": "Replit",
+    "website": "https://replit.com",
+    "sector": "Developer Tools",
+    "stage": "Series B",
+    "location": "San Francisco, CA",
+    "founded": 2016,
+    "employees": "100-200",
+    "description": "Collaborative browser-based IDE and cloud development environment.",
+    "tags": [
+      "ide",
+      "coding",
+      "education",
+      "cloud"
+    ],
+    "funding": "$222M",
+    "lastRound": "Series B",
+    "logo": "R"
+  },
+  {
+    "id": "14",
+    "name": "Vanta",
+    "website": "https://vanta.com",
+    "sector": "Security",
+    "stage": "Series C",
+    "location": "San Francisco, CA",
+    "founded": 2018,
+    "employees": "200-500",
+    "description": "Automated security and compliance platform.",
+    "tags": [
+      "security",
+      "compliance",
+      "soc2",
+      "enterprise"
+    ],
+    "funding": "$203M",
+    "lastRound": "Series C",
+    "logo": "V"
+  },
+  {
+    "id": "15",
+    "name": "Fly.io",
+    "website": "https://fly.io",
+    "sector": "Developer Tools",
+    "stage": "Series B",
+    "location": "Chicago, IL",
+    "founded": 2017,
+    "employees": "50-100",
+    "description": "Deploy apps near your users with global distributed infrastructure.",
+    "tags": [
+      "infrastructure",
+      "deployment",
+      "cloud",
+      "developer tools"
+    ],
+    "funding": "$50M",
+    "lastRound": "Series B",
+    "logo": "F"
+  },
+  {
+    "id": "16",
+    "name": "Temporal",
+    "website": "https://temporal.io",
+    "sector": "Developer Tools",
+    "stage": "Series B",
+    "location": "Seattle, WA",
+    "founded": 2019,
+    "employees": "100-200",
+    "description": "Durable execution platform for long-running workflows.",
+    "tags": [
+      "workflow",
+      "orchestration",
+      "backend",
+      "developer tools"
+    ],
+    "funding": "$120M",
+    "lastRound": "Series B",
+    "logo": "T"
+  },
+  {
+    "id": "17",
+    "name": "Posthog",
+    "website": "https://posthog.com",
+    "sector": "Analytics",
+    "stage": "Series B",
+    "location": "San Francisco, CA",
+    "founded": 2020,
+    "employees": "50-100",
+    "description": "Open source product analytics and feature flagging.",
+    "tags": [
+      "analytics",
+      "open source",
+      "product",
+      "developer tools"
+    ],
+    "funding": "$27M",
+    "lastRound": "Series B",
+    "logo": "P"
+  },
+  {
+    "id": "18",
+    "name": "Mintlify",
+    "website": "https://mintlify.com",
+    "sector": "Developer Tools",
+    "stage": "Seed",
+    "location": "San Francisco, CA",
+    "founded": 2021,
+    "employees": "10-50",
+    "description": "Modern documentation platform for developer products.",
+    "tags": [
+      "documentation",
+      "developer tools",
+      "api",
+      "saas"
+    ],
+    "funding": "$18.5M",
+    "lastRound": "Series A",
+    "logo": "M"
+  },
+  {
+    "id": "19",
+    "name": "Resend",
+    "website": "https://resend.com",
+    "sector": "Developer Tools",
+    "stage": "Seed",
+    "location": "San Francisco, CA",
+    "founded": 2022,
+    "employees": "10-50",
+    "description": "Email API for developers to send transactional emails.",
+    "tags": [
+      "email",
+      "api",
+      "developer tools",
+      "transactional"
+    ],
+    "funding": "$3M",
+    "lastRound": "Seed",
+    "logo": "R"
+  },
+  {
+    "id": "20",
+    "name": "Cal.com",
+    "website": "https://cal.com",
+    "sector": "Productivity",
+    "stage": "Seed",
+    "location": "San Francisco, CA",
+    "founded": 2021,
+    "employees": "10-50",
+    "description": "Open source Calendly alternative for scheduling.",
+    "tags": [
+      "scheduling",
+      "open source",
+      "productivity",
+      "saas"
+    ],
+    "funding": "$25M",
+    "lastRound": "Seed",
+    "logo": "C"
+  }
+]
